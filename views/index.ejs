@@ -1,0 +1,44 @@
+<%- include('layout', { title: 'Trang chủ' }) %>
+
+<div class="row align-items-center mb-5">
+	<div class="col-md-7">
+		<h2 class="text-primary fw-bold mb-3">Chào mừng đến với hệ thống Quản lý Sản phẩm & Nhà cung cấp</h2>
+		<p class="lead">Quản lý sản phẩm, nhà cung cấp, xác thực người dùng, tìm kiếm và lọc sản phẩm dễ dàng.</p>
+		<form class="row g-3 mb-4" method="GET" action="/products">
+			<div class="col-md-6">
+				<input type="text" class="form-control" name="search" placeholder="Tìm kiếm sản phẩm theo tên...">
+			</div>
+			<div class="col-md-4">
+				<select class="form-select" name="supplierId">
+					<option value=''>-- Chọn nhà cung cấp --</option>
+					<% if (suppliers && suppliers.length > 0) { %>
+						<% suppliers.forEach(function(sup) { %>
+							<option value='<%= sup.id %>'><%= sup.name %></option>
+						<% }) %>
+					<% } %>
+				</select>
+			</div>
+			<div class="col-md-2">
+				<button type="submit" class="btn btn-primary w-100">Tìm kiếm</button>
+			</div>
+		</form>
+		<a href="/products" class="btn btn-outline-primary me-2">Xem tất cả sản phẩm</a>
+		<a href="/suppliers" class="btn btn-outline-secondary">Xem tất cả nhà cung cấp</a>
+	</div>
+	<div class="col-md-5 text-center">
+	</div>
+</div>
+<div class="row mt-5">
+	<div class="col-md-12">
+		<h4 class="mb-3">Tính năng nổi bật</h4>
+		<ul class="list-group list-group-flush">
+			<li class="list-group-item">- Quản lý sản phẩm, nhà cung cấp với đầy đủ chức năng CRUD</li>
+			<li class="list-group-item">- Xác thực người dùng, đăng ký, đăng nhập, quên mật khẩu</li>
+			<li class="list-group-item">- Tìm kiếm, lọc sản phẩm theo tên và nhà cung cấp</li>
+			<li class="list-group-item">- Giao diện hiện đại, dễ sử dụng, hỗ trợ di động</li>
+		</ul>
+	</div>
+</div>
+</body>
+</html>
+</div>

@@ -1,0 +1,21 @@
+<%- include('layout', { title: 'Quên mật khẩu' }) %>
+
+<div class='row justify-content-center'>
+	<div class='col-md-6'>
+		<div class='card shadow-sm'>
+			<div class='card-body'>
+				<h3 class='mb-4 text-center text-primary'>Quên mật khẩu</h3>
+				<form action="/forgot" method="POST">
+					<div class="mb-3">
+						<label for="email" class="form-label">Nhập email đã đăng ký</label>
+						<input type="email" class="form-control" id="email" name="email" required>
+					</div>
+					<button type="submit" class="btn btn-primary w-100">Gửi yêu cầu</button>
+				</form>
+				<div class="mt-3 text-center">
+					<a href="/login" class="btn btn-link">Quay lại đăng nhập</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

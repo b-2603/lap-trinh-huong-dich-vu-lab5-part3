@@ -1,0 +1,38 @@
+<%- include('../layout', { title: 'Nhà cung cấp' }) %>
+
+<div class='d-flex justify-content-between align-items-center mb-4'>
+	<h2 class='text-primary'>Danh sách Nhà cung cấp</h2>
+	<a href='/suppliers/form' class='btn btn-success'>Thêm nhà cung cấp</a>
+</div>
+<table class='table table-bordered table-hover bg-white shadow-sm'>
+	<thead class='table-primary'>
+		<tr>
+			<th>#</th>
+			<th>Tên nhà cung cấp</th>
+			<th>Địa chỉ</th>
+			<th>Số điện thoại</th>
+			<th>Hành động</th>
+		</tr>
+	</thead>
+	<tbody>
+		<% if (suppliers && suppliers.length > 0) { %>
+			<% suppliers.forEach(function(supplier, idx) { %>
+				<tr>
+					<td><%= idx + 1 %></td>
+					<td><%= supplier.name %></td>
+					<td><%= supplier.address %></td>
+					<td><%= supplier.phone %></td>
+					<td>
+						<a href="/suppliers/form?id=<%= supplier.id %>" class="btn btn-sm btn-warning">Sửa</a>
+						<form action="/suppliers/delete" method="POST" style="display:inline;" onsubmit="return confirm('Bạn chắc chắn muốn xóa?');">
+							<input type="hidden" name="id" value="<%= supplier.id %>">
+							<button type="submit" class="btn btn-sm btn-danger">Xóa</button>
+						</form>
+					</td>
+				</tr>
+			<% }) %>
+		<% } else { %>
+			<tr><td colspan="5" class="text-center">Chưa có nhà cung cấp nào.</td></tr>
+		<% } %>
+	</tbody>
+</table>

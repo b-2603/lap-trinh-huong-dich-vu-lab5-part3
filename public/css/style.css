@@ -1,0 +1,116 @@
+
+body {
+  background: linear-gradient(120deg, #f5f7fa 60%, #c3cfe2 100%);
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  color: #1a2233;
+}
+
+.card {
+  border-radius: 1.2rem;
+  border: none;
+  box-shadow: 0 4px 24px rgba(30, 41, 59, 0.08);
+  background: #fff;
+  transition: box-shadow 0.2s, border 0.2s;
+}
+.card:hover {
+  box-shadow: 0 8px 32px rgba(30, 41, 59, 0.16);
+  border: 1.5px solid #3a466e;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #283e51 0%, #485563 100%);
+  border: none;
+  color: #fff;
+  border-radius: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(40,62,81,0.10);
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+.btn-primary:hover {
+  background: linear-gradient(90deg, #1a2233 0%, #3a466e 100%);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(40,62,81,0.18);
+}
+.btn-success, .btn-warning, .btn-danger {
+  border-radius: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(40,62,81,0.08);
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.navbar {
+  border-radius: 0 0 1.2rem 1.2rem;
+  box-shadow: 0 2px 12px rgba(30,41,59,0.10);
+  background: linear-gradient(90deg, #232526 0%, #414345 100%) !important;
+}
+
+.table {
+  border-radius: 0.7rem;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(30,41,59,0.06);
+}
+.table th {
+  background: #c3cfe2 !important;
+  color: #283e51;
+  font-weight: 700;
+}
+.table th, .table td {
+  vertical-align: middle;
+  font-size: 1rem;
+}
+
+input.form-control, select.form-select {
+  border-radius: 0.7rem;
+  border: 1px solid #bfc9d1;
+  font-size: 1rem;
+  padding: 0.7rem 1rem;
+  background: #f5f7fa;
+  transition: border 0.2s;
+}
+input.form-control:focus, select.form-select:focus {
+  border-color: #283e51;
+  background: #fff;
+  box-shadow: 0 0 0 2px #c3cfe2;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+footer {
+  background: #e3e9f7;
+  border-radius: 0.7rem;
+  margin-top: 2rem;
+  box-shadow: 0 2px 8px rgba(30,41,59,0.04);
+}
+a {
+  text-decoration: none;
+  color: #283e51;
+  transition: color 0.2s;
+}
+a:hover {
+  text-decoration: underline;
+  color: #485563;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #e9ecef;
+}
+::-webkit-scrollbar-thumb {
+  background: #b6c2d1;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .card, .table, .navbar, footer {
+    border-radius: 0.5rem !important;
+  }
+  h1, h2, h3, h4 {
+    font-size: 1.2rem !important;
+  }
+}

@@ -1,0 +1,36 @@
+<%- include('../layout', { title: 'Đăng ký' }) %>
+
+<div class='row justify-content-center'>
+  <div class='col-md-6'>
+    <div class='card shadow-sm'>
+      <div class='card-body'>
+        <h3 class='mb-4 text-center text-primary'>Đăng ký tài khoản</h3>
+        <% if (typeof error !== 'undefined' && error) { %>
+          <div class="alert alert-danger text-center"><%= error %></div>
+        <% } %>
+  <form action="/auth/register" method="POST">
+          <div class="mb-3">
+            <label for="username" class="form-label">Tên đăng nhập</label>
+            <input type="text" class="form-control" id="username" name="username" required>
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">Mật khẩu</label>
+            <input type="password" class="form-control" id="password" name="password" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="phone" class="form-label">Số điện thoại</label>
+            <input type="text" class="form-control" id="phone" name="phone" required>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Đăng ký</button>
+        </form>
+        <div class="mt-3 text-center">
+          <span>Đã có tài khoản? <a href="/login">Đăng nhập</a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
